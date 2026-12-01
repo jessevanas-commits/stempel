@@ -73,6 +73,7 @@ h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1.02; max-width: 12ch; 
 .panel p, .panel li { color: inherit; }
 .panel.dark li { color: #e7ddd0; }
 .price { font-family: Fraunces, Georgia, serif; font-size: 3rem; margin: 12px 0 0; }
+.offer { grid-column: 1 / -1; }
 .featured { background: #1c1612; color: #fffbf5; }
 .featured .note { color: #d9cbbd; }
 form { display: grid; gap: 14px; }
