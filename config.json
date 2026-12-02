@@ -1,4 +1,7 @@
 {
   "appUrl": "https://stempel-app.netlify.app",
+  "customerDemoUrl": "https://stempel-app.netlify.app/c/KAFE2KAA",
+  "staffDemoUrl": "https://stempel-app.netlify.app/r/cafe-de-kaai/personeel",
+  "requestUrl": "https://stempel-app.netlify.app/#gesprek",
   "contactEmail": "jesse.vanas@windrose.ai"
 }

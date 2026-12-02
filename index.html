@@ -5,6 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Stempel — digitale stempelkaart voor je zaak</title>
   <meta name="description" content="Digitale stempelkaart voor cafés en restaurants in Vlaanderen. Geen app. Van eerste bezoek naar vaste klant.">
+  <link rel="canonical" href="https://jessevanas-commits.github.io/stempel/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jessevanas-commits.github.io/stempel/">
+  <meta property="og:title" content="Stempel — digitale stempelkaart voor je zaak">
+  <meta property="og:description" content="Digitale stempelkaart voor cafés en restaurants in Vlaanderen. Geen app. Van eerste bezoek naar vaste klant.">
+  <meta property="og:image" content="https://jessevanas-commits.github.io/stempel/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stempel — digitale stempelkaart voor je zaak">
+  <meta name="twitter:description" content="Digitale stempelkaart voor cafés en restaurants in Vlaanderen. Geen app. Van eerste bezoek naar vaste klant.">
+  <meta name="twitter:image" content="https://jessevanas-commits.github.io/stempel/og.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
@@ -32,9 +45,12 @@
           <p class="lead">Een digitale stempelkaart op de gsm van je gast. Geen app om te installeren. Jij geeft een stempel aan de toog, zij zien wanneer de gratis koffie klaarstaat.</p>
           <div class="actions">
             <a class="btn" href="#gesprek">Start een proefperiode</a>
-            <a class="btn light" id="demo" href="#demo" aria-disabled="true">Demo volgt</a>
+            <a class="btn" id="demo-customer" href="https://stempel-app.netlify.app/c/KAFE2KAA">Probeer als klant</a>
+            <span class="staff-try">
+              <a class="btn light" id="demo-staff" href="https://stempel-app.netlify.app/r/cafe-de-kaai/personeel">Probeer als personeel</a>
+              <span class="note">Pincode 1234</span>
+            </span>
           </div>
-          <p class="note" id="demo-note">De live demo staat hier zodra de app online is.</p>
         </div>
         <div class="phone" aria-hidden="true">
           <div class="screen">
@@ -66,7 +82,7 @@
     <div class="wrap steps">
       <article><p class="num">01</p><h2>Wij zetten je zaak op</h2><p class="note">Naam, kleur, beloning en een poster met QR. Jij hangt die bij de toog. Wij houden de kaarten bij.</p></article>
       <article><p class="num">02</p><h2>De gast scant met de gsm</h2><p class="note">Geen app uit de winkel. Naam en gsm of e-mail, toestemming, en de kaart staat op het scherm.</p></article>
-      <article><p class="num">03</p><h2>Jij stempel, zij komen terug</h2><p class="note">Het personeel geeft een stempel met een pincode. Eén bezoek telt één keer.</p></article>
+      <article><p class="num">03</p><h2>Jij stempelt, zij komen terug</h2><p class="note">Het personeel geeft een stempel met een pincode. Eén bezoek telt één keer.</p></article>
     </div>
   </section>
   <div class="wrap">
@@ -132,35 +148,15 @@
     <section class="split" id="gesprek">
       <div>
         <h2>Zet Stempel in je zaak.</h2>
-        <p class="note">Vertel wie je bent en welke beloning je wilt geven. Het formulier opent je e-mailprogramma. Er is geen server achter deze pagina.</p>
+        <p class="note">Vertel wie je bent en welke beloning je wilt geven. De aanvraag staat in de app.</p>
       </div>
-      <form class="panel light" id="contact">
-        <div class="grid-2">
-          <label>Naam van de zaak<input name="zaak" required placeholder="Café De Kaai"></label>
-          <label>Jouw naam<input name="naam" required></label>
-        </div>
-        <div class="grid-2">
-          <label>E-mailadres<input name="email" type="email" required></label>
-          <label>Gsm<input name="gsm" inputmode="tel" placeholder="0470 12 34 56"></label>
-        </div>
-        <div class="grid-2">
-          <label>Gemeente<input name="gemeente" placeholder="Antwerpen"></label>
-          <label>Interesse
-            <select name="plan">
-              <option>Proef</option>
-              <option>Start</option>
-              <option>Zaak</option>
-              <option>Groep</option>
-            </select>
-          </label>
-        </div>
-        <label>Bericht<textarea name="bericht" placeholder="Bijvoorbeeld: 8 stempels voor een gratis dessert."></textarea></label>
-        <p class="form-note note" id="form-note" role="status"></p>
-        <button class="btn" type="submit">Start een gesprek</button>
-      </form>
+      <div class="panel light contact-panel">
+        <a class="btn" id="request" href="https://stempel-app.netlify.app/#gesprek">Start een proefperiode</a>
+        <p class="note">Of mail <a id="mailto" href="mailto:jesse.vanas@windrose.ai">jesse.vanas@windrose.ai</a></p>
+      </div>
     </section>
     <footer>
-      <p>Stempel · Antwerpen · digitale stempelkaarten voor horeca</p>
+      <p>Stempel · Antwerpen · digitale stempelkaarten voor horeca · <a href="https://stempel-app.netlify.app/privacy">Privacy</a></p>
       <p>Excl. 21% btw. Geen opstartkost. Maandelijks opzegbaar.</p>
       <p class="powered-line"><a class="powered" href="https://windrose.ai">Powered by Windrose Technology</a></p>
     </footer>

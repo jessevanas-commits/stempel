@@ -39,7 +39,10 @@ nav a:hover { background: rgba(255, 251, 245, 0.7); }
 .eyebrow { color: var(--wax); font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; }
 h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1.02; max-width: 12ch; }
 .lead { color: var(--muted); font-size: 1.15rem; max-width: 38rem; }
-.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; align-items: center; }
+.staff-try { display: inline-flex; align-items: center; gap: 10px; }
+.contact-panel { display: grid; align-content: start; gap: 14px; }
+.contact-panel .btn { justify-self: start; }
 .note { color: var(--muted); font-size: 0.92rem; }
 .phone {
   width: min(360px, 100%); margin: 0 auto; background: #1c1612; border-radius: 36px;
